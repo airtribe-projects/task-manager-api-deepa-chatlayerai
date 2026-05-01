@@ -2,7 +2,6 @@ const express = require('express');
 const router = express.Router();
 const requestAuthentication = require('../Middleware/RequestAuthentication');
 const { getAllTasks, getTaskById, createTask, updateTask, deleteTask } = require('../Controllers/TaskManagerController');
-const { request } = require('../app');
 
 router.get('/tasks', requestAuthentication, getAllTasks);
 router.get('/tasks/:id', requestAuthentication, getTaskById);
