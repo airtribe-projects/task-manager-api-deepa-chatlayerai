@@ -126,4 +126,3 @@ ISC
 2. Create a feature branch.
 3. Make your changes.
 4. Run tests: `npm test`
-5. Submit a pull request.You've used 78% of your session rate limit. Your session rate limit will reset on May 2 at 3:45 AM. [Learn More](https://aka.ms/github-copilot-rate-limit-error)
